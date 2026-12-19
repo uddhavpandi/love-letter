@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#0b0713" />
+<title>For Your Eyes Only — Our Story</title>
+<meta name="description" content="A digital love story. Password protected. Only she can open it." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0713'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle'%3E%F0%9F%92%97%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div id="progress-bar" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===================== PASSWORD GATE ===================== -->
+<div id="gate" class="gate">
+  <div class="gate-collage" data-photos="cute" data-count="10" data-mode="cover" aria-hidden="true"></div>
+  <div class="gate-veil" aria-hidden="true"></div>
+
+  <div class="gate-card">
+    <div class="gate-seal">🔒</div>
+    <p class="mono-label">FILE NO. 2909 — CLASSIFIED</p>
+    <h1 class="gate-title">FOR YOUR<br /><span>EYES ONLY</span></h1>
+    <div class="squiggle" aria-hidden="true">〜〜〜 ✦ 〜〜〜</div>
+    <p class="gate-copy">Some things are too big for a text message.<br />So I built you a whole world instead.</p>
+
+    <div class="lock-dots" id="lock-dots" aria-label="4 digit code">
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="keypad" id="keypad">
+      <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+      <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+      <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+      <button data-key="clear" class="key-fn">C</button><button data-key="0">0</button><button data-key="back" class="key-fn">⌫</button>
+    </div>
+
+    <p class="gate-hint">✦ Hint: your day, in numbers — <strong>DD / MM</strong></p>
+    <p class="gate-error" id="gate-error">Hmm, that's not it. Try again, detective. 👀</p>
+    <p class="gate-footnote">ps. whatever happens next… it's all for you.</p>
+  </div>
+</div>
+
+<!-- ===================== THE STORY ===================== -->
+<main id="story" class="story hidden" aria-hidden="true">
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <div class="hero-collage" data-photos="together" data-count="8" data-mode="cover" aria-hidden="true"></div>
+    <div class="hero-veil" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="mono-label reveal">CHAPTER ZERO · THE BEGINNING OF US</p>
+      <h1 class="hero-title reveal">
+        <span class="line1">THE GIRL</span>
+        <span class="line2">WHO</span>
+        <span class="line3">ANNOYED</span>
+        <span class="line4">EVERYTHING</span>
+        <span class="line5">IN ME…</span>
+      </h1>
+      <p class="hero-sub reveal">…and made it feel like home.</p>
+      <div class="hero-note reveal">a love letter disguised as a website<br /><span>— because you never let me finish a sentence.</span></div>
+      <a href="#prologue" class="scroll-cue reveal"><span>scroll to begin</span><span class="arrow">↓</span></a>
+    </div>
+    <div class="hero-sticker sticker-1" aria-hidden="true">DIVA™</div>
+    <div class="hero-sticker sticker-2" aria-hidden="true">100% YOURS</div>
+  </header>
+
+  <!-- MUSIC BAR -->
+  <div class="music-bar" id="music-bar">
+    <button class="music-toggle" id="music-toggle" aria-label="Toggle music">🎵</button>
+    <div class="music-info">
+      <span class="music-label">NOW PLAYING</span>
+      <span class="music-title" id="music-title">Fantastic Baby — BIGBANG</span>
+    </div>
+    <div class="eq" id="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <button class="music-expand" id="music-expand" aria-label="Music notes">✦</button>
+  </div>
+  <div class="music-panel" id="music-panel">
+    <p>♪ The soundtrack changes with the chapter.<br />Keep scrolling, keep listening.</p>
+    <div class="track-list">
+      <span data-track="fantastic-baby">Fantastic Baby · the lock opens</span>
+      <span data-track="bin-tere">Bin Tere · the quiet parts</span>
+      <span data-track="dildara">Dildara · the warm parts</span>
+      <span data-track="sheela-ki-jawani">Sheela Ki Jawani · your fire</span>
+      <span data-track="love-you-sasha">Love You Sasha · your chaos</span>
+      <span data-track="kaise-mujhe">Kaise Mujhe Tum Mil Gaye · the sorry</span>
+    </div>
+  </div>
+
+  <!-- CHAPTER RAIL -->
+  <nav class="chapter-rail" id="chapter-rail" aria-label="Chapters"></nav>
+
+  <!-- ===================== PROLOGUE ===================== -->
+  <section class="chapter prologue" id="prologue" data-track="bin-tere" data-chapter="00">
+    <div class="chapter-marker">PROLOGUE</div>
+    <div class="chapter-inner">
+      <div class="chapter-head reveal">
+        <p class="mono-label">EPISODE 00</p>
+        <h2>A LIE THAT<br /><em>BECAME US</em></h2>
+        <div class="hairline"></div>
+      </div>
+
+      <!-- GAME SLOT -->
+      <div class="game-slot" data-game="prologue" data-gate="prologue"></div>
+
+      <div class="chapter-body locked">
+      <div class="manga-grid">
+        <div class="panel panel-a reveal">
+          <div class="panel-photo" data-photos="with_friends" data-count="3"></div>
+          <span class="panel-caption">"She's my girlfriend."<br /><small>— me, lying, badly</small></span>
+        </div>
+        <div class="panel panel-b reveal">
+          <div class="speech-bubble">You played the part so well<br />even I almost believed it.</div>
+          <p>They say the best love stories begin with a lie. Ours began with a role I asked you to play — my <b>fake girlfriend</b>, standing in front of my friends with that chin lifted and that look in your eyes that dared the world to say something.</p>
+        </div>
+        <div class="panel panel-c wide reveal">
+          <p>And then you looked at me. Just once. And something in both of us stopped pretending. The act ended quietly, embarrassingly, somewhere between your laugh and my heartbeat — and the real thing began.</p>
+          <div class="handwritten">that's the part that makes us different ♡</div>
+        </div>
+      </div>
+
+      <div class="pull-quote reveal">
+        <span class="quote-mark">“</span>
+        <p>I have spent years being responsible — working hard for my family, burying myself under duties until I forgot the person underneath. Then I look at you: carefree, spontaneous, kissing life full on the mouth. And I see myself in you. I see the person I always wanted to be.</p>
+        <span class="quote-by">— me, finally figuring it out</span>
+      </div>
+
+      <p class="chapter-outro reveal">In your laughter, I get to live that life too. And I will do anything to keep it that way. <span class="blink">▼</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CHAPTER 1 ===================== -->
+  <section class="chapter" id="ch1" data-track="dildara" data-chapter="01">
+    <div class="chapter-marker">CHAPTER 01</div>
+    <div class="chapter-inner">
+      <div class="chapter-head reveal">
+        <p class="mono-label">16 SEPTEMBER · THE ROAD</p>
+        <h2>THE DAY THE<br /><em>ROAD FOUND ME</em></h2>
+        <div class="hairline"></div>
+      </div>
+
+      <!-- GAME SLOT -->
+      <div class="game-slot" data-game="memory" data-gate="ch1"></div>
+
+      <div class="chapter-body locked">
+        <div class="manga-grid">
+          <div class="panel panel-a reveal">
+            <div class="panel-photo" data-photos="cute" data-count="4" data-start="0"></div>
+            <span class="panel-caption">just "walking".<br /><small>sure. 🙄</small></span>
+          </div>
+          <div class="panel panel-b reveal">
+            <p>We didn't meet. We <b>collided</b> — on a road, on an ordinary September evening, while you were "just walking." Sixteen September. I still replay it in slow motion, and I'm not even sorry about it.</p>
+            <div class="speech-bubble alt">we should get food. 🍽️</div>
+          </div>
+          <div class="panel panel-c wide reveal">
+            <p>We went to eat <b>biryani</b>, and later we stood in front of Dmart looking up at the same sky. The stars were just an excuse to keep standing next to you a little longer.</p>
+          </div>
+        </div>
+
+        <div class="tilt-card reveal">
+          <div class="tilt-card-icon">🚬</div>
+          <div>
+            <h3>My first gift to you: a pack of Russian cigarettes.</h3>
+            <p>Ridiculous, I know. But it was the only thing I could think of that felt even remotely as bold as you. And then some random uncle handed us a lighter — like the universe itself was in on the joke, striking the match on page one of us.</p>
+          </div>
+        </div>
+
+        <div class="pull-quote reveal">
+          <span class="quote-mark">“</span>
+          <p>My favourite song is <b>Kun Faya Kun</b>. But the moment I heard <em>Bin Tere</em> and <em>Dildara</em> with you, they stopped being songs and became us.</p>
+          <span class="quote-by">— the soundtrack of a bike ride I'll never forget</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CHAPTER 2 ===================== -->
+  <section class="chapter" id="ch2" data-track="sheela-ki-jawani" data-chapter="02">
+    <div class="chapter-marker">CHAPTER 02</div>
+    <div class="chapter-inner">
+      <div class="chapter-head reveal danger-head">
+        <p class="mono-label">WARNING · HIGHLY ATTRACTIVE</p>
+        <h2>THE GIRL WITH<br /><em>FIRE IN HER HANDS</em></h2>
+        <div class="hairline danger-hairline"></div>
+      </div>
+
+      <div class="game-slot" data-game="fire" data-gate="ch2"></div>
+
+      <div class="chapter-body locked">
+        <div class="hot-mosaic reveal" data-photos="hot" data-count="9"></div>
+
+        <div class="panel panel-c wide reveal">
+          <p>Let's be honest: you are <b>dangerous</b>. Not because of the cigarette — though God knows I'm jealous of that thing. I still remember you arguing with that cab driver, cigarette burning between your fingers, explaining the law like the whole city had personally offended you.</p>
+        </div>
+
+        <div class="jealousy-card reveal">
+          <span class="jealousy-emoji">😤</span>
+          <h3>Confession: I am jealous of a cigarette.</h3>
+          <p>It gets to touch your lips far more often than I do. The wind gets to brush your hair. The sun gets to find you before I can. Meanwhile I'm stuck at work, thinking about the way you said "actually, legally…" with that cigarette in your hand, and falling a little more in love with your ridiculous, unrepentant confidence every time.</p>
+          <p class="handwritten">that drive of yours should be illegal 🔥</p>
+        </div>
+
+        <div class="pull-quote reveal">
+          <span class="quote-mark">“</span>
+          <p>You are not pretty. You are a <b>force of nature</b> in eyeliner — and I am standing far too close to the blast.</p>
+          <span class="quote-by">— sorry, not sorry</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CHAPTER 3 ===================== -->
+  <section class="chapter" id="ch3" data-track="love-you-sasha" data-chapter="03">
+    <div class="chapter-marker">CHAPTER 03</div>
+    <div class="chapter-inner">
+      <div class="chapter-head reveal">
+        <p class="mono-label">THE CHAOS EPISODE</p>
+        <h2>BEAUTIFULLY,<br /><em>UNHINGEDLY YOU</em></h2>
+        <div class="hairline"></div>
+      </div>
+
+      <div class="game-slot" data-game="cringe" data-gate="ch3"></div>
+
+      <div class="chapter-body locked">
+        <div class="split-gallery">
+          <div class="gallery-col reveal">
+            <p class="col-label">THE FUNNY FILES 📁</p>
+            <div class="stack" data-photos="funny" data-count="7"></div>
+          </div>
+          <div class="gallery-col reveal">
+            <p class="col-label">THE CRINGE FILES 🫠</p>
+            <div class="stack" data-photos="cringe" data-count="3"></div>
+          </div>
+        </div>
+
+        <div class="panel panel-c wide reveal">
+          <p>You are a diva in a world that never asked for one, and I wouldn't have it any other way. The cringe, the chaos, the way you can turn one boring afternoon into an entire season of television — I love <b>all</b> of it.</p>
+        </div>
+
+        <div class="tilt-card reveal">
+          <div class="tilt-card-icon">🧒</div>
+          <div>
+            <h3>Your "annoying" is not a flaw. It's the whole point.</h3>
+            <p>Stay the kid who never grew up. Keep being loud, keep being extra, keep making the weird little noises and dragging me into your chaos. I'll be the fool who runs toward the storm every single time.</p>
+          </div>
+        </div>
+
+        <div class="pull-quote reveal">
+          <span class="quote-mark">“</span>
+          <p>If loving you means never having a quiet moment again — then I'll take it. Loudly.</p>
+          <span class="quote-by">— the official soundtrack to your chaos: <em>Love You Sasha</em> 💃</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CHAPTER 4 ===================== -->
+  <section class="chapter" id="ch4" data-track="kaise-mujhe" data-chapter="04">
+    <div class="chapter-marker">CHAPTER 04</div>
+    <div class="chapter-inner">
+      <div class="chapter-head reveal">
+        <p class="mono-label">THE DATES THAT REWROTE ME</p>
+        <h2>11 · 02 · 03<br /><em>THE NUMBERS I WORSHIP</em></h2>
+        <div class="hairline"></div>
+      </div>
+
+      <div class="game-slot" data-game="timeline" data-gate="ch4"></div>
+
+      <div class="chapter-body locked">
+        <div class="date-grid">
+          <div class="date-card reveal">
+            <span class="date-num">11<span>/</span>10</span>
+            <h3>The First Hug</h3>
+            <p>A long bike ride, cold all the way to the bone — and then your arms around me. A warmth I didn't know I'd been missing. For a moment, the responsibilities couldn't reach me.</p>
+          </div>
+          <div class="date-card reveal">
+            <span class="date-num">02<span>/</span>12</span>
+            <h3>The First Kiss</h3>
+            <p>Your lips on my right cheek. I froze. I think I forgot how to breathe for a second. I still remember exactly where we were standing.</p>
+          </div>
+          <div class="date-card reveal">
+            <span class="date-num">03<span>/</span>12</span>
+            <h3>The Real One</h3>
+            <p>Your lips on mine. And the night I lost my innocence — I lost it to you, gladly. I remember every single detail of all of it.</p>
+          </div>
+        </div>
+
+        <div class="together-strip reveal" data-photos="together" data-count="6"></div>
+
+        <div class="pull-quote reveal">
+          <span class="quote-mark">“</span>
+          <p>These aren't dates on a calendar. They're the moments I came back to life. <em>Kaise mujhe tum mil gaye</em> — how did I ever find you?</p>
+          <span class="quote-by">— still wondering, still grateful</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CHAPTER 5 — THE APOLOGY ===================== -->
+  <section class="chapter apology" id="ch5" data-track="kaise-mujhe" data-chapter="05">
+    <div class="chapter-marker">CHAPTER 05</div>
+    <div class="chapter-inner">
+      <div class="chapter-head reveal">
+        <p class="mono-label">THE ONE I'VE BEEN AVOIDING</p>
+        <h2>SORRY,<br /><em>IN EVERY LANGUAGE</em></h2>
+        <div class="hairline"></div>
+      </div>
+
+      <div class="game-slot" data-game="forgive" data-gate="ch5"></div>
+
+      <div class="chapter-body locked">
+        <div class="apology-letter reveal">
+          <div class="letter-paper">
+            <p class="letter-salutation">My love,</p>
+            <p>I know I break the same promise every day. I know I'm not always there. There is a lot on my plate — work, family, the endless arithmetic of making life happen — and I have failed you in the small, stupid ways more times than I can count.</p>
+            <p>But hear me properly this time: in every situation, in every crowded room, on every late night, <b>you are the only one I think about.</b> You feel like the last thing in my life — something I reach for at the very end of the day. But the truth is the opposite. You are the <b>only</b> thing in my life. Everything else is just the plate.</p>
+            <p>I'm sorry. I'm trying. And when we move in, you will finally meet the real me — the one who loves you without a deadline, without an excuse, without saying "later" one more time.</p>
+            <div class="letter-sign">Yours, always,<br /><span>the annoying one ♡</span></div>
+          </div>
+          <div class="letter-clip" aria-hidden="true"></div>
+        </div>
+
+        <div class="boundary-card reveal">
+          <h3>And while I'm being honest…</h3>
+          <ul>
+            <li>💌 <b>My family:</b> I love them too. I know they're against us. I don't care — I will fight for you by any means. But please, never disrespect them. That's the one line I can't cross.</li>
+            <li>🚫 <b>Reddit, the IRS guy, and Parth</b> — yes, <em>that</em> one. Never bring them into our story again. It makes me wildly jealous and genuinely angry. Leave those names out.</li>
+            <li>🧷 <b>And be clingier.</b> Be more attached. Annoy me more. I mean it. More. 😤</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CHAPTER 6 ===================== -->
+  <section class="chapter" id="ch6" data-track="dildara" data-chapter="06">
+    <div class="chapter-marker">CHAPTER 06</div>
+    <div class="chapter-inner">
+      <div class="chapter-head reveal">
+        <p class="mono-label">THE DEGREE OF MY OBSESSION</p>
+        <h2>THE DESSERT<br /><em>IN MY PLATE</em></h2>
+        <div class="hairline"></div>
+      </div>
+
+      <div class="game-slot" data-game="details" data-gate="ch6"></div>
+
+      <div class="chapter-body locked">
+        <div class="manga-grid">
+          <div class="panel panel-a reveal">
+            <div class="panel-photo" data-photos="cute" data-count="3" data-start="18"></div>
+            <span class="panel-caption">the reason I wake up.<br /><small>yes, really.</small></span>
+          </div>
+          <div class="panel panel-b reveal">
+            <p>You are the dessert in my plate — the thing I wait for until the very last, and then savour slowly. The dish I enjoy the most. I wake up every morning knowing that, at the end of the day, <b>you</b> will meet me.</p>
+          </div>
+        </div>
+
+        <div class="pull-quote reveal">
+          <span class="quote-mark">“</span>
+          <p>When I see you enjoying life so carelessly, it feels like I'm doing the same. So stay exactly like that. Stay a kid. Stay annoying. I'll work my ass off to give you a life where the only thing you have to worry about is what to annoy me with next — and whether I'm smiling.</p>
+          <span class="quote-by">— my actual life goal, no jokes</span>
+        </div>
+
+        <div class="promise-card reveal">
+          <span class="promise-tag">PROMISE #2909</span>
+          <p>Every promise I've broken, I'll make up for — one annoying, ridiculous, beautiful moment at a time. I don't keep my promises perfectly. But I keep <em>you</em> in every plan I make.</p>
+          <div class="handwritten">I'll be better. watch me. 👀</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CHAPTER 7 ===================== -->
+  <section class="chapter" id="ch7" data-track="bin-tere" data-chapter="07">
+    <div class="chapter-marker">CHAPTER 07</div>
+    <div class="chapter-inner">
+      <div class="chapter-head reveal">
+        <p class="mono-label">THE FUTURE, ACCORDING TO ME</p>
+        <h2>SUNRISE,<br /><em>MORNING BREATH &amp; US</em></h2>
+        <div class="hairline"></div>
+      </div>
+
+      <div class="game-slot" data-game="future" data-gate="ch7"></div>
+
+      <div class="chapter-body locked">
+        <div class="daydream-grid">
+          <div class="daydream reveal">
+            <span class="dd-icon">🌅</span>
+            <h3>Mornings</h3>
+            <p>I want to wake you with a sunrise. Kiss your morning breath — which, to me, tastes sweeter than any nectar. See your eyes half-open, kiss the little dent on your head, and only then start my day.</p>
+          </div>
+          <div class="daydream reveal">
+            <span class="dd-icon">🚿</span>
+            <h3>Evenings</h3>
+            <p>I want to come home after a long day, shower with you while you yell about your hell of a day — the classmates who left the AC on, how mean the other girls were — and then just eat dinner, put my hand on your right cheek, and let you rest your face there.</p>
+          </div>
+          <div class="daydream reveal">
+            <span class="dd-icon">🛵</span>
+            <h3>Nights</h3>
+            <p>And then cuddle until we fall asleep. And when we move in, we'll go on long bike rides and kiss somewhere in the dark, worrying about getting caught like two idiots who forgot they're adults.</p>
+          </div>
+        </div>
+
+        <div class="together-strip reveal" data-photos="together" data-count="5" data-start="3"></div>
+
+        <div class="pull-quote reveal">
+          <span class="quote-mark">“</span>
+          <p>I repeat the same mistake every day. I promise I'll change. And when we move in, you'll see the real me — the one who lets you annoy the shit out of him, forever.</p>
+          <span class="quote-by">— the version of me I'm becoming for you</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FINALE ===================== -->
+  <section class="chapter finale" id="finale" data-track="bin-tere" data-chapter="08">
+    <div class="chapter-marker">FINALE</div>
+    <div class="chapter-inner">
+      <div class="chapter-head reveal">
+        <p class="mono-label">THE LAST PAGE · FOR NOW</p>
+        <h2>WILL YOU ALWAYS<br /><em>ANNOY ME?</em></h2>
+        <div class="hairline"></div>
+      </div>
+
+      <div class="finale-hero reveal">
+        <div class="finale-photo" data-photos="together" data-count="1" data-start="0"></div>
+        <div class="finale-overlay-text">
+          <span class="handwritten">required by law ♡</span>
+        </div>
+      </div>
+
+      <div class="game-slot" data-game="cling" data-gate="finale"></div>
+
+      <div class="final-letter reveal">
+        <p class="mono-label">THE LOVE LETTER YOU ACTUALLY WANTED</p>
+        <h3>You wanted a love letter.</h3>
+        <p>So I made you this instead — every memory I've collected, pinned to the internet where it can't get lost, where nobody but you can see it. It's bigger than a letter. It's <em>eternal</em>.</p>
+        <p>You slowed me down and taught me to look up. You're the fake girlfriend who became the real everything. You're the cigarette I'm jealous of, the diva I can't argue with, the kid I want to stay forever, the cheek I want to rest my hand on, the dessert I wait for all day.</p>
+        <p>So here's the deal: <b>be more clingy. Be more annoying. Never stop.</b> I'll take it — every single second of it — for the rest of my life.</p>
+        <div class="final-sign">I love you more than words, and slightly less than the cigarette. 😌<br /><span>— your favourite person, 2909 ♡</span></div>
+      </div>
+
+      <div class="end-mark reveal">✦ FIN ✦<br /><span>to be continued… annoyingly.</span></div>
+    </div>
+  </section>
+
+  <!-- ===================== PHOTO VAULT ===================== -->
+  <section class="vault" id="vault">
+    <div class="chapter-inner">
+      <p class="mono-label reveal">THE ARCHIVE · ONLY YOU CAN SEE</p>
+      <h2 class="reveal">THE PHOTO <em>VAULT</em></h2>
+      <p class="vault-sub reveal">Every version of you. Tap a photo to get lost in it. 🥹</p>
+      <div class="vault-tabs reveal" id="vault-tabs">
+        <button data-cat="cute" class="active">cute 🥹</button>
+        <button data-cat="funny">funny 🤪</button>
+        <button data-cat="hot">hot 🔥</button>
+        <button data-cat="together">us ♡</button>
+        <button data-cat="cringe">cringe 🫠</button>
+        <button data-cat="with_friends">with friends 👯</button>
+      </div>
+      <div class="vault-grid" id="vault-grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="mono-label">END OF FILE · 2909</p>
+    <p>Built with too much love and not enough sleep.</p>
+    <p class="handwritten">now go annoy me. it's your job. 💅</p>
+    <a href="#top">back to the top ↑</a>
+  </footer>
+
+</main>
+
+<div id="lightbox" class="lightbox hidden" aria-hidden="true">
+  <button class="lb-close" id="lb-close" aria-label="Close">✕</button>
+  <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous">‹</button>
+  <img id="lb-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
+  <button class="lb-nav lb-next" id="lb-next" aria-label="Next">›</button>
+  <p class="lb-count" id="lb-count"></p>
+</div>
+
+<div id="toast" class="toast" aria-live="polite"></div>
+<div id="confetti" class="confetti" aria-hidden="true"></div>
+
+<audio id="audio-a" preload="auto"></audio>
+<audio id="audio-b" preload="auto"></audio>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
