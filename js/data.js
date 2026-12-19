@@ -72,7 +72,7 @@ const GAMES = {
       },
       {
         q: 'What did we do right after we met?',
-        options: ['Went to eat biryani', 'Went shopping', 'Went to a movie', 'Went straight home'],
+        options: ['Went to eat burger', 'Went shopping', 'Went to a movie', 'Went straight home'],
         answer: 0
       },
       {
